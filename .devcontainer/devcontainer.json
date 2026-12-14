@@ -1,0 +1,13 @@
+{
+  "name": "OmniRoute MCP (temporary Codespace)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [20128],
+  "portsAttributes": {
+    "20128": {
+      "label": "OmniRoute dashboard and MCP",
+      "onAutoForward": "notify",
+      "visibility": "private"
+    }
+  },
+  "postCreateCommand": "npm install --global omniroute"
+}
