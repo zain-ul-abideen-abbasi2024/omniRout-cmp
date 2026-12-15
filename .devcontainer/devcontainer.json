@@ -1,6 +1,11 @@
 {
   "name": "OmniRoute MCP (temporary Codespace)",
-  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "22.22.2"
+    }
+  },
   "forwardPorts": [20128],
   "portsAttributes": {
     "20128": {
@@ -8,6 +13,5 @@
       "onAutoForward": "notify",
       "visibility": "private"
     }
-  },
-  "postCreateCommand": "npm install --global omniroute"
+  }
 }
